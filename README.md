@@ -1,2 +1,2 @@
-# cfc-Centre-de-Formation-Classique
+# CFC-Centre-de-Formation-Classique
 CFC Website
