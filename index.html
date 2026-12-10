@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CFC — Centre de Formation Classique | Depuis 1992</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Overlay mobile pour la sidebar -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Barre latérale (Sidebar) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <img src="logo-cfc.png" alt="Logo CFC Centre de Formation Classique" class="sidebar-logo" />
+      <div class="brand-text">
+        <span class="brand-acronym">C.F.C.</span>
+        <span class="brand-since" data-i18n="brand_since">Fondé en 1992 • 35 Ans Cap-Haïtien Rue 15 Q</span>
+      </div>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Fermer le menu">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#accueil" class="nav-link active">
+        <i class="fas fa-home"></i>
+        <span data-i18n="nav_home">Accueil</span>
+      </a>
+      <a href="#apropos" class="nav-link">
+        <i class="fas fa-landmark"></i>
+        <span data-i18n="nav_about">Notre Institution</span>
+      </a>
+      <a href="#programmes" class="nav-link">
+        <i class="fas fa-graduation-cap"></i>
+        <span data-i18n="nav_programs">Cycles Académiques</span>
+      </a>
+      <a href="#cfcl" class="nav-link">
+        <i class="fas fa-globe-americas"></i>
+        <span data-i18n="nav_cfcl">École de Langues (CFCL)</span>
+      </a>
+      <a href="#administration" class="nav-link">
+        <i class="fas fa-user-tie"></i>
+        <span data-i18n="nav_admin">Administration</span>
+      </a>
+      <a href="#annonces" class="nav-link">
+        <i class="fas fa-bullhorn"></i>
+        <span data-i18n="nav_announcements">Annonces</span>
+      </a>
+      <a href="#inscriptions" class="nav-link">
+        <i class="fas fa-file-signature"></i>
+        <span data-i18n="nav_admissions">Inscriptions</span>
+      </a>
+      <a href="#contact" class="nav-link">
+        <i class="fas fa-address-book"></i>
+        <span data-i18n="nav_contact">Contact</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="sidebar-socials">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram CFC" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://whatsapp.com/channel" target="_blank" rel="noopener noreferrer" aria-label="Chaîne WhatsApp CFC" title="Chaîne WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="mailto:cfc1992@yahoo.fr" aria-label="Envoyer un email" title="cfc1992@yahoo.fr">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+      <p class="sidebar-motto" data-i18n="motto_short">Amour • Honneur • Succès</p>
+    </div>
+  </aside>
+
+  <!-- Conteneur Principal -->
+  <div class="main-wrapper">
+    <!-- En-tête (Header) -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="topbar-title">
+          <strong>Centre de Formation Classique</strong>
+          <span class="badge-sky">Kaytchotcho • Est. 1992</span>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <!-- Sélecteur de langue -->
+        <div class="lang-switcher" role="group" aria-label="Choix de la langue">
+          <button class="lang-btn active" data-lang="fr">FR</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="es">ES</button>
+        </div>
+
+        <!-- Bouton Mode Nuit / Jour -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Corps de la page -->
+    <main>
+      <!-- SECTION 1 : ACCUEIL (HERO) -->
+      <section id="accueil" class="hero-section">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-award"></i>
+            <span data-i18n="hero_badge">1992 – 2027 • 35 Ans d'Excellence Éducative</span>
+          </div>
+          <h1 data-i18n="hero_title">Centre de Formation Classique (CFC)</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            De la 1<sup>ère</sup> Année Fondamentale au Nouveau Secondaire 4 (Terminale) — Former des citoyens intègres, compétents et ouverts sur le monde sous la devise : <strong>Amour, Honneur, Succès</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#inscriptions" class="btn btn-primary" data-i18n="hero_cta_primary">Renseignements & Inscriptions</a>
+            <a href="#cfcl" class="btn btn-outline" data-i18n="hero_cta_secondary">Découvrir le CFCL (Langues)</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">1992</span>
+              <span class="stat-label" data-i18n="stat_founded">Année de fondation</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">1<sup>re</sup> – NSIV</span>
+              <span class="stat-label" data-i18n="stat_levels">Cursus complet</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2</span>
+              <span class="stat-label" data-i18n="stat_schools">Écoles intégrées (CFC & CFCL)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-emblem-card">
+          <img src="logo-cfc.png" alt="Emblème officiel du Centre de Formation Classique" class="hero-logo" />
+          <p class="emblem-verse">« Que ta fidélité est Grande, Ô Éternel ! »</p>
+          <span class="emblem-tagline" data-i18n="emblem_tagline">Au Service du Pays • Kaytchotcho</span>
+        </div>
+      </section>
+
+      <!-- SECTION 2 : À PROPOS DE L'ÉCOLE -->
+      <section id="apropos" class="section">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="about_kicker">Identité & Mission</span>
+          <h2 data-i18n="about_title">Une Institution de Référence Depuis 1992</h2>
+          <p class="section-desc" data-i18n="about_desc">
+            Implanté à Kaytchotcho, le Centre de Formation Classique accompagne la jeunesse haïtienne depuis plus de trois décennies avec rigueur académique, encadrement moral et ouverture culturelle.
+          </p>
+        </div>
+
+        <div class="cards-grid three-cols">
+          <article class="info-card">
+            <div class="card-icon"><i class="fas fa-book-open"></i></div>
+            <h3 data-i18n="about_c1_title">Excellence Académique</h3>
+            <p data-i18n="about_c1_text">
+              Un programme structuré conforme aux exigences du Ministère de l'Éducation Nationale, préparant rigoureusement les élèves aux examens officiels de la 9<sup>e</sup> A.F. et du Baccalauréat (NSIV).
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon"><i class="fas fa-compass"></i></div>
+            <h3 data-i18n="about_c2_title">Valeurs & Discipline</h3>
+            <p data-i18n="about_c2_text">
+              Guidés par nos piliers — Amour, Honneur et Succès — nous cultivons le respect mutuel, le sens des responsabilités et le dépassement de soi au quotidien.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon"><i class="fas fa-hands-helping"></i></div>
+            <h3 data-i18n="about_c3_title">Encadrement Personnalisé</h3>
+            <p data-i18n="about_c3_text">
+              Un corps professoral qualifié et attentif assure un suivi régulier de chaque apprenant afin de révéler son plein potentiel intellectuel et humain.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3 : CYCLES ACADÉMIQUES (1ÈRE ANNÉE À NSIV) -->
+      <section id="programmes" class="section section-alt">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="prog_kicker">Parcours Scolaire</span>
+          <h2 data-i18n="prog_title">De la 1<sup>ère</sup> Année au Nouveau Secondaire 4 (NSIV)</h2>
+          <p class="section-desc" data-i18n="prog_desc">
+            Un cheminement continu et cohérent conçu pour bâtir des bases solides dès l'enfance jusqu'à l'entrée à l'université.
+          </p>
+        </div>
+
+        <div class="cards-grid three-cols">
+          <article class="program-card">
+            <div class="program-level" data-i18n="prog_1_badge">1<sup>er</sup> & 2<sup>e</sup> Cycles Fondamentaux</div>
+            <h3 data-i18n="prog_1_title">Enseignement Primaire (1<sup>re</sup> à 6<sup>e</sup> A.F.)</h3>
+            <p data-i18n="prog_1_text">
+              Acquisition méthodique de la lecture, de l'écriture, du calcul, des sciences d'observation et de l'instruction civique dans un cadre bienveillant et stimulant.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="prog_1_li1">Maîtrise du français, du créole et initiation aux langues</li>
+              <li data-i18n="prog_1_li2">Logique mathématique et éveil scientifique</li>
+              <li data-i18n="prog_1_li3">Éducation morale, artistique et citoyenne</li>
+            </ul>
+          </article>
+
+          <article class="program-card">
+            <div class="program-level" data-i18n="prog_2_badge">3<sup>e</sup> Cycle Fondamental</div>
+            <h3 data-i18n="prog_2_title">Fondamental Supérieur (7<sup>e</sup> à 9<sup>e</sup> A.F.)</h3>
+            <p data-i18n="prog_2_text">
+              Approfondissement disciplinaire, développement de l'esprit analytique et préparation intensive aux épreuves officielles de fin d'études fondamentales.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="prog_2_li1">Sciences expérimentales, mathématiques et littérature</li>
+              <li data-i18n="prog_2_li2">Méthodologie de travail et ateliers dirigés</li>
+              <li data-i18n="prog_2_li3">Préparation ciblée aux examens d'État de 9<sup>e</sup> A.F.</li>
+            </ul>
+          </article>
+
+          <article class="program-card">
+            <div class="program-level" data-i18n="prog_3_badge">Secondaire Rénové</div>
+            <h3 data-i18n="prog_3_title">Nouveau Secondaire (NSI à NSIV / Terminale)</h3>
+            <p data-i18n="prog_3_text">
+              Consolidation des savoirs scientifiques, littéraires et économiques pour mener nos finissants de Terminale (NSIV) vers la réussite au Baccalauréat.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="prog_3_li1">Filières sciences, mathématiques, lettres et gestion</li>
+              <li data-i18n="prog_3_li2">Examens blancs périodiques et orientation universitaire</li>
+              <li data-i18n="prog_3_li3">Leadership, éloquence et culture générale</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4 : CFCL - CENTRE DE FORMATION CLASSIQUE EN LANGUES (INFORMATION UNIQUEMENT) -->
+      <section id="cfcl" class="section">
+        <div class="cfcl-banner">
+          <div class="cfcl-header">
+            <span class="cfcl-pill"><i class="fas fa-language"></i> <span data-i18n="cfcl_pill">Département Spécialisé • Anglais & Espagnol</span></span>
+            <h2 data-i18n="cfcl_title">CFCL — Centre de Formation Classique en Langues</h2>
+            <p data-i18n="cfcl_intro">
+              Au sein même du Centre de Formation Classique, le <strong>CFCL</strong> est une école dédiée exclusivement à l'apprentissage intensif et pratique de l'<strong>Anglais</strong> et de l'<strong>Espagnol</strong>, reconnue pour l'originalité et l'efficacité de son approche pédagogique.
+            </p>
+          </div>
+
+          <div class="cfcl-grid">
+            <div class="cfcl-feature">
+              <i class="fas fa-globe"></i>
+              <div>
+                <h4 data-i18n="cfcl_f1_title">Patronage d'Institutions Internationales</h4>
+                <p data-i18n="cfcl_f1_text">
+                  Le CFCL bénéficie du patronage et de l'appui d'institutions internationales, garantissant des standards élevés d'enseignement linguistique et une reconnaissance académique solide.
+                </p>
+              </div>
+            </div>
+
+            <div class="cfcl-feature">
+              <i class="fas fa-comments"></i>
+              <div>
+                <h4 data-i18n="cfcl_f2_title">Enseignements Pratiques et Différents</h4>
+                <p data-i18n="cfcl_f2_text">
+                  Loin des méthodes purement théoriques, notre pédagogie privilégie l'immersion orale active, les simulations professionnelles, les débats et la communication en situation réelle dès les premiers cours.
+                </p>
+              </div>
+            </div>
+
+            <div class="cfcl-feature">
+              <i class="fas fa-plane-departure"></i>
+              <div>
+                <h4 data-i18n="cfcl_f3_title">Voyage d'Immersion en Fin de Session</h4>
+                <p data-i18n="cfcl_f3_text">
+                  À l'issue de la session, le CFCL organise un voyage éducatif et culturel dans des pays où l'anglais ou l'espagnol sont parlés nativement, permettant aux étudiants de pratiquer la langue sur le terrain.
+                </p>
+              </div>
+            </div>
+
+            <div class="cfcl-feature">
+              <i class="fas fa-certificate"></i>
+              <div>
+                <h4 data-i18n="cfcl_f4_title">Programmes Anglais & Espagnol Tous Niveaux</h4>
+                <p data-i18n="cfcl_f4_text">
+                  Cursus structurés par niveaux (Débutant, Intermédiaire, Avancé) ouverts aux élèves du CFC ainsi qu'aux jeunes et adultes souhaitant maîtriser deux langues internationales majeures.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cfcl-note">
+            <i class="fas fa-info-circle"></i>
+            <span data-i18n="cfcl_note">
+              Espace d'information institutionnelle — Pour toute demande d'admission au CFCL, veuillez consulter les coordonnées officielles dans la section Inscriptions ci-dessous.
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 : ADMINISTRATION DE L'ÉCOLE -->
+      <section id="administration" class="section section-alt">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="admin_kicker">Gouvernance & Direction</span>
+          <h2 data-i18n="admin_title">Administration de l'École</h2>
+          <p class="section-desc" data-i18n="admin_desc">
+            Une équipe dirigeante expérimentée dédiée à la rigueur administrative, à l'excellence pédagogique et à l'épanouissement des élèves.
+          </p>
+        </div>
+
+        <div class="cards-grid three-cols">
+          <article class="admin-card">
+            <div class="admin-avatar">
+              <span>MB</span>
+            </div>
+            <h3>Marc Donald Bazile</h3>
+            <p class="admin-role" data-i18n="admin_role_1">PDG, Administrateur Comptable Agréé</p>
+            <p class="admin-bio" data-i18n="admin_bio_1">
+              Assure la direction générale, la gestion stratégique et la gouvernance financière de l'institution dans le respect des valeurs fondatrices de 1992.
+            </p>
+          </article>
+
+          <article class="admin-card">
+            <div class="admin-avatar">
+              <span>WS</span>
+            </div>
+            <h3>Werley Saintilien</h3>
+            <p class="admin-role" data-i18n="admin_role_2">Directeur Académique</p>
+            <p class="admin-bio" data-i18n="admin_bio_2">
+              Supervise la planification pédagogique, l'encadrement du corps enseignant et le suivi des programmes du fondamental au Nouveau Secondaire 4.
+            </p>
+          </article>
+
+          <article class="admin-card">
+            <div class="admin-avatar">
+              <span>MM</span>
+            </div>
+            <h3>Madame Maryse</h3>
+            <p class="admin-role" data-i18n="admin_role_3">Directrice Primaire</p>
+            <p class="admin-bio" data-i18n="admin_bio_3">
+              Coordone les activités éducatives et l'accompagnement quotidien des élèves du cycle primaire afin d'assurer des bases solides et harmonieuses.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 6 : ANNONCES -->
+      <section id="annonces" class="section">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="ann_kicker">Actualités & Vie Scolaire</span>
+          <h2 data-i18n="ann_title">Annonces & Événements</h2>
+        </div>
+
+        <div class="announcement-empty-box">
+          <div class="announcement-icon">
+            <i class="fas fa-calendar-alt"></i>
+          </div>
+          <h3 data-i18n="ann_empty_title">Rien à afficher pour ce moment</h3>
+          <p data-i18n="ann_empty_sub">Les événements à venir s’afficheront ici.</p>
+        </div>
+      </section>
+
+      <!-- SECTION 7 : INSCRIPTIONS (CFC + CFCL, SANS ACHAT INTÉGRÉ) -->
+      <section id="inscriptions" class="section section-alt">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="adm_kicker">Admissions CFC & CFCL</span>
+          <h2 data-i18n="adm_title">Inscriptions — École Classique & École de Langues</h2>
+          <p class="section-desc" data-i18n="adm_desc">
+            Les inscriptions concernent l'ensemble des classes du <strong>Centre de Formation Classique (CFC : 1<sup>re</sup> Année à NSIV)</strong> ainsi que les sessions du <strong>Centre de Formation Classique en Langues (CFCL : Anglais & Espagnol)</strong>.
+          </p>
+        </div>
+
+        <div class="admission-box">
+          <div class="admission-steps">
+            <h3 data-i18n="adm_docs_title">Pièces généralement requises au secrétariat</h3>
+            <ul class="check-list">
+              <li data-i18n="adm_doc_1">Acte de naissance ou extrait des archives nationales</li>
+              <li data-i18n="adm_doc_2">Dernier bulletin scolaire ou relevé de notes officiel (pour le CFC)</li>
+              <li data-i18n="adm_doc_3">Deux (2) photos d'identité récentes</li>
+              <li data-i18n="adm_doc_4">Test de classement linguistique sur place (pour le CFCL)</li>
+            </ul>
+          </div>
+
+          <div class="admission-contact-panel">
+            <h3 data-i18n="adm_cta_heading">Pour plus d’informations appelez ou écrivez au numéro :</h3>
+            <div class="phone-list">
+              <a href="tel:+50931958686" class="phone-pill"><i class="fas fa-phone-alt"></i> +509 31 95 8686</a>
+              <a href="tel:+50937273737" class="phone-pill"><i class="fas fa-phone-alt"></i> +509 37 27 3737</a>
+              <a href="tel:+50937455232" class="phone-pill"><i class="fas fa-phone-alt"></i> +509 37 45 5232</a>
+              <a href="tel:+50940107595" class="phone-pill"><i class="fas fa-phone-alt"></i> +509 40 10 7595</a>
+            </div>
+
+            <div class="email-action-row">
+              <a href="mailto:cfc1992@yahoo.fr" class="email-link">
+                <i class="fas fa-envelope"></i> cfc1992@yahoo.fr
+              </a>
+              <button type="button" class="btn-copy-email" data-email="cfc1992@yahoo.fr">
+                <i class="fas fa-copy"></i> <span data-i18n="copy_email">Copier l'email</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8 : CONTACT -->
+      <section id="contact" class="section">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="contact_kicker">Nous Joindre</span>
+          <h2 data-i18n="contact_title">Contact & Coordonnées Officielles</h2>
+          <p class="section-desc" data-i18n="contact_desc">
+            Notre secrétariat est à votre disposition pour répondre à toutes vos questions concernant le CFC et le CFCL.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="card-icon"><i class="fas fa-phone-volume"></i></div>
+            <h3 data-i18n="contact_phones_title">Lignes Téléphoniques & WhatsApp</h3>
+            <ul class="contact-links-list">
+              <li><a href="tel:+50931958686">+509 31 95 8686</a></li>
+              <li><a href="tel:+50937273737">+509 37 27 3737</a></li>
+              <li><a href="tel:+50937455232">+509 37 45 5232</a></li>
+              <li><a href="tel:+50940107595">+509 40 10 7595</a></li>
+            </ul>
+          </div>
+
+          <div class="contact-card">
+            <div class="card-icon"><i class="fas fa-envelope-open-text"></i></div>
+            <h3 data-i18n="contact_email_title">Courrier Électronique</h3>
+            <p class="contact-email-display">
+              <a href="mailto:cfc1992@yahoo.fr">cfc1992@yahoo.fr</a>
+            </p>
+            <button type="button" class="btn btn-primary btn-copy-email" data-email="cfc1992@yahoo.fr">
+              <i class="fas fa-copy"></i> <span data-i18n="copy_email">Copier l'email</span>
+            </button>
+          </div>
+
+          <div class="contact-card">
+            <div class="card-icon"><i class="fas fa-share-alt"></i></div>
+            <h3 data-i18n="contact_social_title">Réseaux & Canaux Officiels</h3>
+            <p data-i18n="contact_social_desc">Suivez l'actualité du CFC et du CFCL sur nos plateformes officielles :</p>
+            <div class="social-buttons">
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn insta">
+                <i class="fab fa-instagram"></i> Instagram
+              </a>
+              <a href="https://whatsapp.com/channel" target="_blank" rel="noopener noreferrer" class="social-btn whatsapp">
+                <i class="fab fa-whatsapp"></i> Channel WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page (Footer) -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <img src="logo-cfc.png" alt="Logo CFC" class="footer-logo" />
+            <div>
+              <h4>Centre de Formation Classique (CFC)</h4>
+              <p data-i18n="footer_sub">École Primaire, Secondaire (1<sup>re</sup> à NSIV) & CFCL (Langues)</p>
+            </div>
+          </div>
+          <p class="footer-motto" data-i18n="footer_motto">
+            Fondé en 1992 • Kaytchotcho — Amour, Honneur, Succès • Au Service du Pays.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav_title">Navigation Rapide</h4>
+          <ul class="footer-links">
+            <li><a href="#accueil" data-i18n="nav_home">Accueil</a></li>
+            <li><a href="#programmes" data-i18n="nav_programs">Cycles Académiques</a></li>
+            <li><a href="#cfcl" data-i18n="nav_cfcl">École de Langues (CFCL)</a></li>
+            <li><a href="#administration" data-i18n="nav_admin">Administration</a></li>
+            <li><a href="#inscriptions" data-i18n="nav_admissions">Inscriptions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_contact_title">Contact Officiel</h4>
+          <ul class="footer-contact-list">
+            <li><i class="fas fa-phone"></i> <a href="tel:+50931958686">+509 31 95 8686</a></li>
+            <li><i class="fas fa-phone"></i> <a href="tel:+50937273737">+509 37 27 3737</a> / <a href="tel:+50937455232">+509 37 45 5232</a></li>
+            <li><i class="fas fa-phone"></i> <a href="tel:+50940107595">+509 40 10 7595</a></li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:cfc1992@yahoo.fr">cfc1992@yahoo.fr</a>
+              <button type="button" class="mini-copy-btn btn-copy-email" data-email="cfc1992@yahoo.fr" title="Copier l'email">
+                <i class="fas fa-copy"></i>
+              </button>
+            </li>
+          </ul>
+          <div class="footer-socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://whatsapp.com/channel" target="_blank" rel="noopener noreferrer" aria-label="Channel WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 1992 – <span id="currentYear">2026</span> Centre de Formation Classique (CFC) & CFCL. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Notification Toast lors de la copie de l'email -->
+  <div class="toast" id="copyToast" role="status" aria-live="polite">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMessage">Adresse email copiée : cfc1992@yahoo.fr</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
